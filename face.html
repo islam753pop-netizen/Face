@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Face — распознавание лиц</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 24px; background: #f5f5f5; color: #222; }
+  h1 { font-size: 22px; }
+  .card { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin: 12px 0; max-width: 720px; }
+  .card h2 { margin-top: 0; font-size: 17px; }
+  code { background: #f0f0f0; padding: 2px 5px; border-radius: 4px; font-size: 13px; }
+  pre { background: #f7f7f7; padding: 10px; overflow-x: auto; font-size: 13px; border-radius: 6px; }
+  a { color: #1a56b0; }
+  ul { margin: 8px 0; padding-left: 20px; }
+</style>
+</head>
+<body>
+<h1>Face: распознавание лиц</h1>
+<p>Страница-заглушка для проекта «Репозиторий Face». Ниже — что обычно входит в такой проект и с чего начать.</p>
+
+<div class="card">
+<h2>Что это</h2>
+<p>Система распознавания лиц в реальном времени: сбор датасета, обучение модели (LBPH / Fisherfaces) и распознавание с веб-камеры, видеопотока или изображения. Ведётся лог распознаваний с датой, временем и процентом уверенности.</p>
+</div>
+
+<div class="card">
+<h2>Запуск</h2>
+<pre>git clone https://github.com/Poziloi/face_recognizer.git
+cd face_recognizer
+pip install -r requirements.txt
+python main.py</pre>
+<ul>
+  <li>В папке проекта нужен файл <code>haarcascade_frontalface_default.xml</code> (из репозитория OpenCV).</li>
+  <li>Меню (1–6): добавить пользователя и обучить модель, обучить вручную (LBPH / Fisherfaces), распознавание с камеры / по ссылке / на изображении.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Похожие репозитории</h2>
+<ul>
+  <li><a href="https://github.com/ikboljon1/StudentManagement-FaceRecognition">StudentManagement-FaceRecognition</a> — учёт посещаемости студентов по лицу (OpenCV + MySQL).</li>
+  <li><a href="https://github.com/serengil/deepface">DeepFace</a> — библиотека-обёртка: верификация и поиск лица, единый API для FaceNet512, VGG-Face, OpenFace и др.</li>
+  <li><a href="https://github.com/ageitgey/face_recognition">face_recognition</a> — самый популярный API распознавания лиц для Python (≈57 тыс. звёзд).</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Что добавить на эту страницу</h2>
+<ul>
+  <li>Кнопка «Запустить распознавание» (переход на <code>/recognize</code> или вызов <code>main.py</code>).</li>
+  <li>Поле загрузки фото для проверки по базе.</li>
+  <li>Таблица последних событий из <code>face_log.txt</code>.</li>
+</ul>
+</div>
+</body>
+</html>
